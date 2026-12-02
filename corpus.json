@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rondonia/cacoal/acts",
+ "path": "brazil/rondonia/cacoal/acts",
+ "acts": 929,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Cacoal (SAPL)",
+ "name": "Cacoal",
+ "code": "BR-RO-CACOAL",
+ "language": "pt",
+ "coverage": "929 acts, 929 dated versions from 2020-04-07 to 2026-09-22; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-04-07",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Cacoal (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
